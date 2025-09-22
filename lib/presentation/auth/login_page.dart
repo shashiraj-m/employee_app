@@ -30,12 +30,12 @@ class LoginPage extends StatelessWidget {
               Image.asset('assets/png/signin.png'),
               const SizedBox(height: 40),
               SizedBox(
-                width: 220,
+                width: 210,
                 child: ElevatedButton(
                   style: ElevatedButton.styleFrom(
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 15,
-                      vertical: 15,
+                      horizontal: 10,
+                      vertical: 10,
                     ),
                   ),
 
@@ -43,8 +43,8 @@ class LoginPage extends StatelessWidget {
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       SizedBox(
-                        height: 30,
-                        width: 40,
+                        height: 25,
+                        width: 25,
                         child: SvgPicture.asset('assets/svg/google.svg'),
                       ),
                       const Text(

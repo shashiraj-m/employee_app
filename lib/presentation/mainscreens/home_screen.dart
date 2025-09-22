@@ -223,7 +223,7 @@ class _HomePageState extends State<HomePage> {
     );
 
     if (settings.authorizationStatus == AuthorizationStatus.authorized) {
-      print("✅ Notifications granted");
+      print("Notifications granted");
     }
 
     String? token = await messaging.getToken();

@@ -8,7 +8,7 @@ class UserBloc extends Bloc<UserEvent, UserState> {
   final UserApiService _userApiService;
 
   UserBloc(this._userApiService) : super(UserInitial()) {
-    // Fetch users (with pagination)
+  
     on<FetchUsers>((event, emit) async {
       try {
         if (state is UsersLoaded && event.loadMore) {
@@ -50,7 +50,7 @@ class UserBloc extends Bloc<UserEvent, UserState> {
       }
     });
 
-    // Create user → then refetch
+   
     on<CreateUser>((event, emit) async {
       emit(UserLoading());
       try {
@@ -68,7 +68,7 @@ class UserBloc extends Bloc<UserEvent, UserState> {
       }
     });
 
-    // Update user → then refetch
+    
     on<UpdateUser>((event, emit) async {
       emit(UserLoading());
       try {
@@ -86,7 +86,7 @@ class UserBloc extends Bloc<UserEvent, UserState> {
       }
     });
 
-    // Delete user → then refetch
+   
     on<DeleteUser>((event, emit) async {
       emit(UserLoading());
       try {
@@ -108,7 +108,7 @@ class UserBloc extends Bloc<UserEvent, UserState> {
       }
     });
 
-    // Fetch single user detail
+
     on<FetchUserDetail>((event, emit) async {
       emit(UserLoading());
       try {
